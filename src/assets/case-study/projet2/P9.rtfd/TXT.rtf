@@ -1,0 +1,1586 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica-Bold;\f1\froman\fcharset0 Times-Roman;\f2\fswiss\fcharset0 Helvetica-Oblique;
+\f3\fswiss\fcharset0 Helvetica;\f4\froman\fcharset0 Times-Bold;\f5\fnil\fcharset0 LucidaGrande;
+\f6\fnil\fcharset0 LucidaGrande-Bold;}
+{\colortbl;\red255\green255\blue255;\red24\green41\blue81;\red0\green0\blue0;\red35\green63\blue131;
+\red71\green71\blue71;\red26\green26\blue26;\red255\green255\blue255;\red239\green239\blue239;}
+{\*\expandedcolortbl;;\cssrgb\c12157\c21961\c39216;\cssrgb\c0\c0\c0;\cssrgb\c18039\c32549\c58431;
+\cssrgb\c34902\c34902\c34902;\cssrgb\c13333\c13333\c13333;\cssrgb\c100000\c100000\c100000;\cssrgb\c94902\c94902\c94902;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww16760\viewh14160\viewkind0
+\deftab720
+\pard\pardeftab720\sa133\qc\partightenfactor0
+
+\f0\b\fs45\fsmilli22667 \cf2 \expnd0\expndtw0\kerning0
+Cohorte 2 \'97 Projet Inter-Parcours S8
+\f1\b0\fs24 \cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa533\qc\partightenfactor0
+
+\f2\i\fs29\fsmilli14667 \cf4 Simulation entreprise : deux cas d'usage \'97 Covoiturage inter-quartiers & Coop\'e9ration agricole
+\f1\i0\fs24 \cf0 \
+\pard\pardeftab720\sa133\qc\partightenfactor0
+
+\f3\fs34\fsmilli17333 \cf5 Guide des flows \'97 Covoiturage (avec PM) 
+\f1\fs24 \cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf2 1. Contexte et objectifs p\'e9dagogiques
+\f4\fs48 \cf0 \
+\pard\pardeftab720\sa200\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 Cette \'e9valuation reproduit le fonctionnement d'une \'e9quipe produit en entreprise. 16 groupes travaillent en parall\'e8le sur l'un de deux cas d'usage, chacun associ\'e9 \'e0 une configuration d'\'e9quipe pr\'e9cise :
+\f1\fs24 \cf0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa106\partightenfactor0
+\ls1\ilvl0
+\f3\fs29\fsmilli14667 \cf0 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+8 groupes sur le cas Covoiturage inter-quartiers, AVEC Product Manager : le besoin part d'une id\'e9e \'e0 explorer (discovery compl\'e8te, de z\'e9ro jusqu'au cadrage technique).\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+8 groupes sur le cas AgriCoop Connect (coop\'e9ration agricole), SANS Product Manager : le besoin arrive d\'e9j\'e0 formalis\'e9 par un client, comme c'est souvent le cas en agence ou en ESN.\
+\pard\pardeftab720\sa200\partightenfactor0
+\cf6 Le cas d'usage d\'e9termine donc directement la configuration d'\'e9quipe : il n'y a pas de croisement entre les deux \'97 un groupe \'ab avec PM \'bb travaille toujours sur le Covoiturage, un groupe \'ab sans PM \'bb toujours sur AgriCoop Connect.
+\f1\fs24 \cf0 \
+
+\f3\fs29\fsmilli14667 \cf6 Chaque groupe est compos\'e9 de Fullstack Developers, Business Analysts, 1 Digital Marketer et Data Scientists \'97 les effectifs exacts varient l\'e9g\'e8rement d'un cas \'e0 l'autre (voir section 9). Les groupes Covoiturage comptent en plus 2 Product Managers.
+\f1\fs24 \cf0 \
+\pard\pardeftab720\sa200\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf4 Les deux cas d'usage
+\f4\fs36 \cf0 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat2 \clwWidth2263\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat2 \clwWidth1922\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat2 \clwWidth4503\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat2 \clwWidth2263\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Cas d'usage
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Configuration
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Probl\'e9matique
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Repo technique
+\f4\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth2263\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth1922\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth4503\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth2263\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 Covoiturage inter-quartiers
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 AVEC PM (8 groupes)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 De nombreux habitants combinent plusieurs modes de transport informels pour rejoindre un quartier voisin, avec un co\'fbt et un temps d'attente impr\'e9visibles. La plateforme doit mettre en relation conducteurs occasionnels et passagers d'un trajet similaire.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 akieni-scaffold-covoiturage (voir section 9.1)
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth2263\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth1922\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth4503\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth2263\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 \cell \lastrow\row
+\pard\pardeftab720\sa200\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf4 Le r\'f4le du client
+\f4\fs36 \cf0 \
+\pard\pardeftab720\sa200\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 Pour les deux cas d'usage, le \'ab client \'bb est jou\'e9 par un CP ou une personne d\'e9sign\'e9e. Pour le Covoiturage, ce r\'f4le intervient ponctuellement lors de la Discovery des PM (entretiens simul\'e9s). Pour garder l'\'e9valuation \'e9quitable, les r\'e9ponses du client doivent rester coh\'e9rentes entre tous les groupes traitant le m\'eame cas d'usage.
+\f1\fs24 \cf0 \
+
+\f3\fs29\fsmilli14667 \cf6 Ce document d\'e9taille, \'e9tape par \'e9tape, qui fait quoi, dans quel ordre, avec quel livrable, et \'e0 quel moment de la semaine \'97 pour les deux cas.
+\f1\fs24 \cf0 \
+
+\f3\fs29\fsmilli14667 \cf6 Le d\'e9veloppement s'appuie sur un repo scaffold d\'e9di\'e9 \'e0 chaque cas (voir section 9) : pour le Covoiturage, un mini-site Flask + HTML/CSS/JS de 5 pages ; pour AgriCoop Connect, un mini-site Flask + HTML/CSS/JS de 6 pages. Dans les deux cas, chaque Fullstack et chaque Data compl\'e8te une portion pr\'e9cise et d\'e9j\'e0 test\'e9e. Le cadrage produit/BA doit rester compatible avec le scaffold correspondant.
+\f1\fs24 \cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf2 2. Vue d'ensemble comparative
+\f4\fs48 \cf0 \
+\pard\pardeftab720\sa200\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 Les deux cas convergent tr\'e8s vite : seule la phase initiale de cadrage du besoin diff\'e8re. \'c0 partir de la r\'e9daction des sp\'e9cifications, le flow est identique.
+\f1\fs24 \cf0 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat2 \clwWidth2923\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2880
+\clvertalc \clcbpat2 \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx5760
+\clvertalc \clcbpat2 \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf7 Aspect
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Covoiturage \'97 AVEC Product Manager
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 AgriCoop Connect \'97 SANS Product Manager
+\f4\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth2923\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 Point de d\'e9part
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Discovery men\'e9e par les PM (le besoin est \'e0 explorer)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cahier des charges existant, fourni par un \'ab client \'bb fictif
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth2923\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2880
+\clvertalc \clcbpat8 \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx5760
+\clvertalc \clcbpat8 \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9finition du persona
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Co-construction Product Managers + Digital Marketer
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Digital Marketer seul, comme pour les autres groupes
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth2923\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Proposition de valeur
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 R\'e9dig\'e9e par le Digital Marketer
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Textes produit + rapport bailleur, r\'e9dig\'e9s par le Digital Marketer
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth2923\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2880
+\clvertalc \clcbpat8 \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx5760
+\clvertalc \clcbpat8 \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cadrage transmis aux BA
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Document de pr\'e9sentation de la Discovery
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cahier des charges du client (d\'e9j\'e0 existant)
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth2923\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 R\'f4le du Business Analyst
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Clarifie le besoin aupr\'e8s des PM, r\'e9dige cahier des charges / FRD / user stories / BPMN
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Clarifie le besoin comme avec un client r\'e9el, r\'e9dige cahier des charges / FRD / user stories / BPMN
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth2923\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2880
+\clvertalc \clcbpat8 \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx5760
+\clvertalc \clcbpat8 \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cadrage Senior Dev (CP)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Identique pour les deux cas
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Identique pour les deux cas
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth2923\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2880
+\clvertalc \clshdrawnil \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx5760
+\clvertalc \clshdrawnil \clwWidth4143\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9veloppement (Dev, Data, Marketing)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 5 pages, 6 fonctions backend, 12 fonctions front
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 6 pages, 16 fonctions backend, 10 fonctions front
+\f1\fs24 \cf0 \cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf2 3. Flow d\'e9taill\'e9 \'97 Cas Covoiturage (Groupes AVEC Product Manager)
+\f4\fs48 \cf0 \
+\pard\pardeftab720\sa200\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 8 groupes. Composition : 2 Product Managers, 1 \'e0 2 BA, 1 Digital Marketer, 4 \'e0 5 Fullstack Dev, 2 \'e0 3 Data Scientists.
+\f1\fs24 \cf0 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat2 \clwWidth205\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clcbpat2 \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clcbpat2 \clwWidth1304\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clcbpat2 \clwWidth5934\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clcbpat2 \clwWidth1736\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clcbpat2 \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clcbpat2 \clwWidth1669\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf7 #
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 \'c9tape
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Qui
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Description
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Livrable
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Jour
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Transmis \'e0
+\f4\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth205\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clshdrawnil \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clshdrawnil \clwWidth1304\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clshdrawnil \clwWidth5934\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clshdrawnil \clwWidth1736\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clshdrawnil \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clshdrawnil \clwWidth1669\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 1
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Discovery
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Product Managers
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Recherche utilisateur, benchmark concurrentiel, identification des besoins et opportunit\'e9s autour du covoiturage inter-quartiers \'97 peut inclure des entretiens simul\'e9s avec le \'ab client \'bb (CP ou personne d\'e9sign\'e9e).
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Synth\'e8se de Discovery
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J1 
+\f5 \uc0\u8594 
+\f3  J2 matin
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Digital Marketer
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth205\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clcbpat8 \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clcbpat8 \clwWidth1304\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clcbpat8 \clwWidth5934\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clcbpat8 \clwWidth1736\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clcbpat8 \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clcbpat8 \clwWidth1669\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 2
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Persona & Proposition de valeur
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 PM + Digital Marketer
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Co-construction du persona principal ; le Digital Marketer r\'e9dige la proposition de valeur associ\'e9e.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fiche Persona + Proposition de valeur
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J2 matin
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Business Analysts
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth205\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clshdrawnil \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clshdrawnil \clwWidth1304\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clshdrawnil \clwWidth5934\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clshdrawnil \clwWidth1736\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clshdrawnil \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clshdrawnil \clwWidth1669\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 3
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Pr\'e9sentation de la Discovery
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Product Managers
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Pr\'e9sentation structur\'e9e de la discovery, du persona et des opportunit\'e9s identifi\'e9es, \'e0 destination des BA.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Support de pr\'e9sentation
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J2 apr\'e8s-midi
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Business Analysts
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth205\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clcbpat8 \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clcbpat8 \clwWidth1304\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clcbpat8 \clwWidth5934\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clcbpat8 \clwWidth1736\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clcbpat8 \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clcbpat8 \clwWidth1669\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 4
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Clarification & sp\'e9cifications
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Business Analysts
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Questionnement des PM et du \'ab client \'bb (CP/d\'e9sign\'e9) pour affiner le besoin ; r\'e9daction du cahier des charges, du FRD et des user stories.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cahier des charges + FRD + Backlog
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J2 apr\'e8s-midi 
+\f5 \uc0\u8594 
+\f3  J4 matin
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 CP (Senior Dev)
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth205\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clshdrawnil \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clshdrawnil \clwWidth1304\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clshdrawnil \clwWidth5934\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clshdrawnil \clwWidth1736\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clshdrawnil \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clshdrawnil \clwWidth1669\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 5
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cadrage Senior Dev
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 CP (r\'f4le Senior Dev)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Revue du BPMN, des user stories et de la priorisation propos\'e9e par les PM ; le CP les valide ou les ajuste pour qu'elles restent r\'e9alisables avec le repo existant (5 pages, 6 fonctions backend, 12 fonctions front d\'e9j\'e0 pr\'e9vues).
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Backlog V1 valid\'e9 + rappel des fichiers non modifiables
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J4 apr\'e8s-midi
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Dev, Data, Marketer
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth205\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clcbpat8 \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clcbpat8 \clwWidth1304\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clcbpat8 \clwWidth5934\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clcbpat8 \clwWidth1736\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clcbpat8 \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clcbpat8 \clwWidth1669\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 6
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9veloppement
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fullstack Dev + Data Scientists
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Chaque Dev compl\'e8te sa page assign\'e9e (index/recherche/trajet/proposer/confirmation) + 2 fonctions JS dans functions.js. Chaque Data compl\'e8te les 6 fonctions pures de logic.py. Tests fournis (pytest / functions.test.html) : rouge au d\'e9part, vert \'e0 l'arriv\'e9e.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Pages + fonctions backend (tests au vert)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J4 apr\'e8s-midi 
+\f5 \uc0\u8594 
+\f3  J6
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 \'97
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth205\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clshdrawnil \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clshdrawnil \clwWidth1304\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clshdrawnil \clwWidth5934\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clshdrawnil \clwWidth1736\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clshdrawnil \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clshdrawnil \clwWidth1669\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 7
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Copywriting & SEO
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Digital Marketer + Dev
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 R\'e9daction des contenus (nom, positionnement) et optimisation SEO, en bin\'f4me avec le Dev en charge de index.html.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Landing page (index.html) optimis\'e9e
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J5 
+\f5 \uc0\u8594 
+\f3  J6
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 \'97
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth205\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clcbpat8 \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clcbpat8 \clwWidth1304\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clcbpat8 \clwWidth5934\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clcbpat8 \clwWidth1736\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clcbpat8 \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clcbpat8 \clwWidth1669\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 8
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Int\'e9gration & D\'e9mo
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Tout le groupe
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Int\'e9gration finale, tests, r\'e9p\'e9tition. Pitch structur\'e9 : le PM pr\'e9sente le probl\'e8me et le p\'e9rim\'e8tre, le BA la sp\'e9cification, les Dev font la d\'e9mo live (navigation sur les 5 pages), le DM le go-to-market.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9mo fonctionnelle + pitch
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J7
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 CP (\'e9valuation)
+\f1\fs24 \cf0 \cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf2 4. Flow d\'e9taill\'e9 \'97 Cas AgriCoop Connect (Groupes SANS Product Manager)
+\f4\fs48 \cf0 \
+\pard\pardeftab720\sa200\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 8 groupes. Composition : 1 \'e0 2 BA, 1 Digital Marketer, Fullstack Dev (plus de 3 personnes), Data Scientists (1 \'e0 4 personnes), pas de Product Manager.
+\f1\fs24 \cf0 \
+
+\f3\fs29\fsmilli14667 \cf6 Ici, tout part d'un cahier des charges d\'e9j\'e0 r\'e9dig\'e9, comme si la coop\'e9rative COMAKI (Kint\'e9l\'e9) se pr\'e9sentait directement avec son besoin formalis\'e9 de digitalisation \'97 une situation tout aussi fr\'e9quente en entreprise.
+\f1\fs24 \cf0 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat2 \clwWidth163\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clcbpat2 \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clcbpat2 \clwWidth1255\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clcbpat2 \clwWidth8209\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clcbpat2 \clwWidth1647\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clcbpat2 \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clcbpat2 \clwWidth1532\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf7 #
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 \'c9tape
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Qui
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Description
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Livrable
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Jour
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Transmis \'e0
+\f4\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth163\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clshdrawnil \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clshdrawnil \clwWidth1255\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clshdrawnil \clwWidth8209\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clshdrawnil \clwWidth1647\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clshdrawnil \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clshdrawnil \clwWidth1532\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 1
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 R\'e9ception du cahier des charges
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Business Analysts
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Le groupe re\'e7oit le cahier des charges de la coop\'e9rative COMAKI, comme si un client r\'e9el se pr\'e9sentait avec un besoin d\'e9j\'e0 formalis\'e9.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cahier des charges initial (fourni)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J1
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 \'97
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth163\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clcbpat8 \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clcbpat8 \clwWidth1255\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clcbpat8 \clwWidth8209\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clcbpat8 \clwWidth1647\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clcbpat8 \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clcbpat8 \clwWidth1532\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 2
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9finition du persona
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Digital Marketer
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Construit le persona principal (ex. membre coop\'e9rateur, gestionnaire) et la proposition de valeur, comme dans le cas Covoiturage.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fiche Persona + Proposition de valeur
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J1 
+\f5 \uc0\u8594 
+\f3  J2
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Business Analysts
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth163\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clshdrawnil \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clshdrawnil \clwWidth1255\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clshdrawnil \clwWidth8209\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clshdrawnil \clwWidth1647\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clshdrawnil \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clshdrawnil \clwWidth1532\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 3
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Clarification & sp\'e9cifications
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Business Analysts
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Clarifie le besoin (questions au \'ab client \'bb, jou\'e9 par un CP ou une personne d\'e9sign\'e9e), r\'e9dige le cahier des charges, le FRD, le BPMN et les user stories avec crit\'e8res d'acceptation.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cahier des charges + FRD + BPMN + Backlog
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J2 
+\f5 \uc0\u8594 
+\f3  J4 matin
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 CP (Senior Dev)
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth163\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clcbpat8 \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clcbpat8 \clwWidth1255\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clcbpat8 \clwWidth8209\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clcbpat8 \clwWidth1647\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clcbpat8 \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clcbpat8 \clwWidth1532\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 4
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cadrage Senior Dev
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 CP (r\'f4le Senior Dev)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Sans PM, c'est le CP qui d\'e9finit la priorisation V1 avec le BA, en veillant \'e0 l'alignement avec le repo existant (6 pages, 16 fonctions backend en 3 zones, 10 fonctions front).
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Backlog V1 valid\'e9 + rappel des fichiers non modifiables
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J4 apr\'e8s-midi
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Dev, Data, Marketer
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth163\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clshdrawnil \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clshdrawnil \clwWidth1255\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clshdrawnil \clwWidth8209\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clshdrawnil \clwWidth1647\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clshdrawnil \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clshdrawnil \clwWidth1532\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 5
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9veloppement
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fullstack Dev + Data Scientists
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Chaque Dev compl\'e8te sa page assign\'e9e (dashboard/membres/livraisons/paiements/ventes+statistiques) + 2 fonctions JS. Les Data se r\'e9partissent les 16 fonctions de logic.py (3 zones). Tests fournis (29 pytest + 20 functions.test.html) : rouge au d\'e9part, vert \'e0 l'arriv\'e9e.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Pages + fonctions backend (tests au vert)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J4 apr\'e8s-midi 
+\f5 \uc0\u8594 
+\f3  J6
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 \'97
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth163\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clcbpat8 \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clcbpat8 \clwWidth1255\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clcbpat8 \clwWidth8209\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clcbpat8 \clwWidth1647\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clcbpat8 \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clcbpat8 \clwWidth1532\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 6
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Contenus produit & rapport bailleur
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Digital Marketer + Dev
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 R\'e9daction des textes produit (pages membres/livraisons/ventes) et d'un rapport bailleur pr\'e9sentant l'impact du projet pour la coop\'e9rative.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Textes produit + rapport bailleur
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J5 
+\f5 \uc0\u8594 
+\f3  J6
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 \'97
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth163\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx1234
+\clvertalc \clshdrawnil \clwWidth2054\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2468
+\clvertalc \clshdrawnil \clwWidth1255\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx3702
+\clvertalc \clshdrawnil \clwWidth8209\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4937
+\clvertalc \clshdrawnil \clwWidth1647\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6171
+\clvertalc \clshdrawnil \clwWidth831\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx7405
+\clvertalc \clshdrawnil \clwWidth1532\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 7
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Int\'e9gration & D\'e9mo
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Tout le groupe
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Sans PM, le BA fusionne la pr\'e9sentation du probl\'e8me/p\'e9rim\'e8tre avec sa partie sp\'e9cification. Dev : d\'e9mo live sur les 6 pages. DM : pr\'e9sentation du rapport bailleur.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9mo fonctionnelle + pitch
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J7
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 CP (\'e9valuation)
+\f1\fs24 \cf0 \cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\
+\
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf2 5. Planning de la semaine S8 (Lundi 
+\f6 \uc0\u8594 
+\f0  Dimanche)
+\f4\fs48 \cf0 \
+\pard\pardeftab720\sa200\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 Le projet s'\'e9tend d\'e9sormais sur 7 jours, ce qui laisse plus de marge pour le cadrage et un vrai sprint de d\'e9veloppement de 3 jours (vendredi, samedi, dimanche matin). Points de bascule \'e0 respecter : cahier des charges/FRD/user stories finalis\'e9s au plus tard le J4 matin, backlog V1 valid\'e9 au plus tard le J4 apr\'e8s-midi.
+\f1\fs24 \cf0 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat2 \clwWidth1320\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat2 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat2 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat2 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf7 Jour
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Covoiturage (avec PM)
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 AgriCoop Connect (sans PM)
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 En parall\'e8le (Dev / Data / Marketer)
+\f4\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1320\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 Lundi (J1)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Stand-up de lancement ; d\'e9marrage de la Discovery
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Stand-up de lancement ; r\'e9ception et lecture du cahier des charges COMAKI
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Dev/Data : prise en main du repo existant, setup environnement. Marketer : veille concurrentielle (pr\'e9paration persona).
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth1320\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Mardi (J2)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Finalisation Discovery + Persona/Valeur (matin) ; pr\'e9sentation aux BA (apr\'e8s-midi)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Clarification du besoin avec le \'ab client \'bb (CP/d\'e9sign\'e9) ; persona finalis\'e9 par le Marketer
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Data : identification des fonctions/donn\'e9es n\'e9cessaires selon les premiers \'e9changes.
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1320\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Mercredi (J3)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 BA r\'e9digent cahier des charges/FRD/user stories, en clarifiant si besoin avec les PM et/ou le client
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 BA r\'e9digent cahier des charges/FRD/user stories, en clarifiant si besoin avec le client
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Data commence \'e0 esquisser les fonctions g\'e9n\'e9riques.
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth1320\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Jeudi (J4)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 BA finalisent cahier des charges/FRD/user stories (matin) ; Cadrage Senior Dev (apr\'e8s-midi)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Idem : specs finalis\'e9es le matin, cadrage l'apr\'e8s-midi
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Dev pr\'e9pare l'architecture des pages en attendant la validation du backlog.
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1320\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Vendredi (J5)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Sprint de d\'e9veloppement \'97 jour 1 (Dev + Data) ; Copywriting & SEO d\'e9marre (Marketer + Dev)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Sprint de d\'e9veloppement \'97 jour 1 (Dev + Data) ; textes produit & rapport bailleur d\'e9marrent (Marketer + Dev)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Stand-up Vendredi = bilan d'avancement \'e0 mi-parcours (pas encore la d\'e9mo finale).
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth1320\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Samedi (J6)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Sprint de d\'e9veloppement \'97 jour 2, en autonomie (Dev + Data) ; finalisation Copywriting & SEO
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Sprint de d\'e9veloppement \'97 jour 2, en autonomie (Dev + Data) ; finalisation textes produit & rapport bailleur
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Point d'avancement asynchrone (message WhatsApp) si besoin d'un arbitrage CP.
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth1320\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth3283\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Dimanche (J7)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Int\'e9gration finale, tests, r\'e9p\'e9tition (matin) ; D\'e9mo/soutenance (apr\'e8s-midi)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Int\'e9gration finale, tests, r\'e9p\'e9tition (matin) ; D\'e9mo/soutenance (apr\'e8s-midi)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9mo devant les CPs (\'e9valuation) l'apr\'e8s-midi.
+\f1\fs24 \cf0 \cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf2 6. R\'f4les et responsabilit\'e9s
+\f4\fs48 \cf0 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat2 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat2 \clwWidth1783\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat2 \clwWidth3683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat2 \clwWidth3343\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 R\'f4le
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Effectif / groupe
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Responsabilit\'e9s cl\'e9s
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Principaux livrables
+\f4\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth1783\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth3683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth3343\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 Product Manager
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 2 (Covoiturage uniquement)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Discovery, d\'e9finition du persona (avec le Marketer), pr\'e9sentation du cadrage aux BA, arbitrages produit tout au long du projet.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Synth\'e8se de Discovery, support de pr\'e9sentation
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth1783\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth3683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth3343\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Business Analyst
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 1 \'e0 2
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Clarification du besoin, r\'e9daction cahier des charges / FRD / user stories / BPMN, interface avec le cadrage Senior Dev.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cahier des charges, FRD, BPMN, backlog
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth1783\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth3683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth3343\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Digital Marketer
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 1
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Covoiturage : persona, proposition de valeur, copywriting & SEO. AgriCoop : persona, textes produit, rapport bailleur.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fiche persona, proposition de valeur, contenus
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth1783\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth3683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth3343\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fullstack Developer
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 4-5 (Covoiturage) / >3 (AgriCoop)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9veloppement des pages selon le backlog prioris\'e9.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Pages fonctionnelles
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth1783\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth3683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth3343\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Data Scientist
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 2-3 (Covoiturage) / 1-4 (AgriCoop)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9veloppement des fonctions consomm\'e9es par le backend.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fonctions / API backend
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth1783\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth3683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth3343\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Client (r\'f4le jou\'e9)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 1 par cas d'usage
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 CP ou personne d\'e9sign\'e9e : r\'e9pond aux questions de clarification des BA (tous les groupes) et, ponctuellement, aux entretiens de Discovery des PM. Garde des r\'e9ponses coh\'e9rentes entre tous les groupes du m\'eame cas.
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 R\'e9ponses de clarification / entretiens simul\'e9s
+\f1\fs24 \cf0 \cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf2 7. Points de vigilance p\'e9dagogiques
+\f4\fs48 \cf0 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa106\partightenfactor0
+\ls2\ilvl0
+\f3\b0\fs29\fsmilli14667 \cf0 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Le format s'\'e9tend sur 7 jours (lundi 
+\f5 \uc0\u8594 
+\f3  dimanche) : le respect des points de bascule (J4 matin pour les specs, J4 apr\'e8s-midi pour le backlog V1) laisse un vrai sprint de 3 jours (vendredi-samedi-dimanche matin) pour le d\'e9veloppement.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Le cadrage Senior Dev (\'e9tape CP) est le m\'eame pour tous les groupes : c'est le moment de v\'e9rit\'e9 o\'f9 les specs des BA rencontrent la r\'e9alit\'e9 du repo existant.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Le r\'f4le de \'ab client \'bb (CP ou personne d\'e9sign\'e9e) doit \'eatre assur\'e9 de fa\'e7on coh\'e9rente pour tous les groupes d'un m\'eame cas d'usage \'97 pr\'e9voir sa disponibilit\'e9 aux moments cl\'e9s (Discovery avec PM, clarification BA pour tous les groupes), y compris un minimum le week-end si les groupes avancent sur cette p\'e9riode.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Le Digital Marketer travaille en parall\'e8le du BA d\'e8s le J1 (groupes sans PM), pour ne pas d\'e9pendre de la fin de la clarification du besoin.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Les Data Scientists peuvent d\'e9marrer les fonctions g\'e9n\'e9riques (non d\'e9pendantes des specs finales) d\'e8s le J3, pour gagner du temps.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Cas Covoiturage : pour un groupe \'e0 4 Fullstack Dev (au lieu de 5-6), le r\'f4le \'ab int\'e9grateur \'bb (menu burger, mode sombre, coh\'e9rence globale, merge des branches) devient une responsabilit\'e9 collective de fin de sprint plut\'f4t que le r\'f4le d\'e9di\'e9 d'une personne.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Cas AgriCoop : si un groupe compte plus de 5 Fullstack Dev, les personnes suppl\'e9mentaires peuvent \'e9pauler l'int\'e9gration globale ou se r\'e9partir diff\'e9remment sur les 6 pages (ex. bin\'f4me sur ventes/statistiques).\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Sans PM, pr\'e9voir que le BA pr\'e9sente \'e0 la fois le probl\'e8me/p\'e9rim\'e8tre et la sp\'e9cification lors de la soutenance, pour compenser l'absence du PM.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Le sprint de d\'e9veloppement incluant un samedi, pr\'e9ciser aux groupes s'il s'agit d'un temps encadr\'e9 ou en autonomie compl\'e8te, pour \'e9viter toute ambigu\'eft\'e9 sur la disponibilit\'e9 des CPs ce jour-l\'e0.\
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs24 \cf0 \
+\
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf2 8. Checklist r\'e9capitulative des livrables
+\f4\fs48 \cf0 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat2 \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat2 \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat2 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat2 \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Livrable
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Responsable
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 Format
+\f4\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf7 \'c9ch\'e9ance
+\f4\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\b0\fs29\fsmilli14667 \cf6 Synth\'e8se de Discovery
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Product Managers
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Document
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J2 matin (Covoiturage uniquement)
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fiche Persona + Proposition de valeur
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Digital Marketer
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Document
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J2 (Covoiturage) / J1-J2 (AgriCoop)
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Support de pr\'e9sentation Discovery
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Product Managers
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Slides
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J2 apr\'e8s-midi (Covoiturage uniquement)
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Cahier des charges + FRD + BPMN
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Business Analysts
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Document
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J4 matin
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Backlog user stories prioris\'e9 (V1)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 BA + CP (Senior Dev)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Tableur
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J4 apr\'e8s-midi
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Pages fonctionnelles
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fullstack Developers
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Application
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J5 
+\f5 \uc0\u8594 
+\f3  J7
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Fonctions backend
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Data Scientists
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Code / API
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J5 
+\f5 \uc0\u8594 
+\f3  J7
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Landing page \'97 copywriting & SEO (Covoiturage)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Digital Marketer + Dev
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Page web
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J5 
+\f5 \uc0\u8594 
+\f3  J6
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clshdrawnil \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clshdrawnil \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clshdrawnil \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clshdrawnil \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Textes produit + rapport bailleur (AgriCoop)
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Digital Marketer + Dev
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Document + pages
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J5 
+\f5 \uc0\u8594 
+\f3  J6
+\f1\fs24 \cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalc \clcbpat8 \clwWidth3463\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx2160
+\clvertalc \clcbpat8 \clwWidth2383\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx4320
+\clvertalc \clcbpat8 \clwWidth2123\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx6480
+\clvertalc \clcbpat8 \clwWidth2963\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadt106 \clpadl133 \clpadb106 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 D\'e9mo finale
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Tout le groupe
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 Pr\'e9sentation live
+\f1\fs24 \cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f3\fs29\fsmilli14667 \cf6 J7 apr\'e8s-midi
+\f1\fs24 \cf0 \cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\
+\
+\
+Pour ce projet j\'92\'e9tais PM et PO, C\'92etais un projet d\'92akieni Academy a faire en squat, ajuste bien ce contenu par rapport aux images \
+Ne g\'e8re pas partout ou y;a agri-corp, sans PM}
