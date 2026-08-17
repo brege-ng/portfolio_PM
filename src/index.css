@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/fraunces.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/archivo.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/plex-mono-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/plex-mono-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/plex-mono-600.woff2') format('woff2');
+}
+
+:root {
+  --bg: 239 234 220;
+  --bg-raised: 250 248 237;
+  --bg-sunken: 230 224 204;
+  --ink: 27 35 28;
+  --ink-soft: 75 84 73;
+  --ink-faint: 123 131 117;
+  --line: 214 207 182;
+  --line-strong: 190 181 150;
+  --forest: 30 107 69;
+  --forest-strong: 21 79 51;
+  --amber: 185 121 28;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: 14 21 16;
+    --bg-raised: 22 31 23;
+    --bg-sunken: 10 15 11;
+    --ink: 236 232 216;
+    --ink-soft: 183 188 172;
+    --ink-faint: 124 133 119;
+    --line: 40 50 42;
+    --line-strong: 55 66 56;
+    --forest: 79 174 124;
+    --forest-strong: 111 196 148;
+    --amber: 238 176 74;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(var(--bg));
+  color: rgb(var(--ink));
+  font-family: 'Archivo', -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgb(var(--forest));
+  color: rgb(var(--bg-raised));
+}
+
+h1, h2, h3 {
+  font-family: 'Fraunces', Georgia, serif;
+  text-wrap: balance;
+}
+
+.pitch-grid {
+  background-image:
+    repeating-linear-gradient(90deg, rgb(var(--line)) 0 1px, transparent 1px 120px),
+    repeating-linear-gradient(0deg, rgb(var(--line)) 0 1px, transparent 1px 120px);
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+  -webkit-mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
