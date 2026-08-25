@@ -12,7 +12,7 @@ const item = {
 const skills = [
   {
     title: 'Discovery & recherche',
-    desc: "Interviews utilisateurs, construction de personas, cartographie du user journey et identification des points de friction.",
+    desc: "Interviews utilisateurs, personas, user journeys, benchmark concurrentiel et identification des points de friction.",
     icon: (
       <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
         <circle cx="8" cy="8" r="5.2" stroke="currentColor" strokeWidth="1.5" />
@@ -22,7 +22,7 @@ const skills = [
   },
   {
     title: 'Cadrage & priorisation',
-    desc: 'Matrice Impact / Effort, MVP Canvas, arbitrage du périmètre pour maximiser la valeur au moindre coût de développement.',
+    desc: 'Scoring RICE, matrice Impact / Effort, MVP Canvas, arbitrage du périmètre pour maximiser la valeur au moindre coût.',
     icon: (
       <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
         <circle cx="9" cy="9" r="6.2" stroke="currentColor" strokeWidth="1.5" />
@@ -32,8 +32,8 @@ const skills = [
     ),
   },
   {
-    title: 'Pilotage produit',
-    desc: 'Définition de métriques de succès, roadmap post-MVP, tests de validation utilisateur sur prototype.',
+    title: 'Pilotage produit & Squad',
+    desc: 'Définition d\'OKRs, animation de sprints agiles (Scrum/Kanban), synchronisation dev/data/BA et validation terrain.',
     icon: (
       <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
         <path d="M2.5 15L6.5 8L10 11.5L15.5 3.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
@@ -43,7 +43,7 @@ const skills = [
   },
   {
     title: 'Outils & collaboration',
-    desc: "Figma pour le prototypage, Miro pour l'idéation collective, Notion pour la documentation produit.",
+    desc: "Jira & Trello pour le suivi de sprint, Confluence & Notion pour la documentation produit, Figma & Miro pour le design.",
     icon: (
       <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
         <rect x="2.5" y="2.5" width="6" height="6" rx="1.2" stroke="currentColor" strokeWidth="1.5" />

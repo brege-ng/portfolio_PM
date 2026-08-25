@@ -8,8 +8,8 @@ const fadeUp = {
 const facts = [
   { label: 'Localisation', value: 'Brazzaville, Congo' },
   { label: 'Formation', value: 'Licence Génie Logiciel · PM Foundations' },
-  { label: 'Focus', value: 'Discovery, cadrage MVP, priorisation' },
-  { label: 'Outils', value: 'Figma, Miro, Notion' },
+  { label: 'Focus', value: 'Discovery, cadrage MVP, priorisation RICE, OKRs' },
+  { label: 'Outils', value: 'Jira, Confluence, Trello, Figma, Miro, Notion' },
 ]
 
 export default function About() {
@@ -44,8 +44,7 @@ export default function About() {
             <p>
               Formé aux fondamentaux du Product Management (Akieni Academy), j'applique aujourd'hui
               cette double casquette — technique et produit — sur des projets ancrés dans des besoins
-              concrets, comme SportConnect Congo : de la découverte utilisateur au cadrage d'un MVP
-              priorisé.
+              concrets : SportConnect Congo (centralisation sportive), Tokende (covoiturage urbain en squad agile) ou encore le repositionnement stratégique de Yango à Brazzaville.
             </p>
           </motion.div>
 

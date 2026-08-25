@@ -13,11 +13,11 @@ const item = {
 }
 
 const tickerItems = [
-  'SPRINT DE 3 JOURS',
-  '5 INTERVIEWS UTILISATEURS',
-  '3 PERSONAS',
-  '6 FONCTIONNALITÉS MVP',
-  'MATRICE IMPACT / EFFORT',
+  'DISCOVERY & ENTRETIENS',
+  '3 ÉTUDES DE CAS PRODUIT',
+  'CADRAGE MVP & USER STORIES',
+  'PRIORISATION RICE & IMPACT / EFFORT',
+  'JIRA · CONFLUENCE · TRELLO',
   'FIGMA · MIRO · NOTION',
 ]
 
@@ -58,7 +58,7 @@ export default function Hero() {
             href="#realisations"
             className="inline-flex items-center gap-2 font-semibold text-sm px-5 py-3.5 rounded-full bg-forest text-white transition-all duration-200 hover:bg-forest-strong hover:-translate-y-0.5 hover:shadow-lg"
           >
-            Voir l'étude de cas
+            Explorer les réalisations
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
               <path d="M3 11L11 3M11 3H4.5M11 3V9.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
