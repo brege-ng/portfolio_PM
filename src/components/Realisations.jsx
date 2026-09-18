@@ -21,6 +21,12 @@ import yangoValueProp from '../assets/case-study/projet3/yango-value-prop.png'
 import yangoConfluence from '../assets/case-study/projet3/yango-confluence-docs.png'
 import yangoJira from '../assets/case-study/projet3/yango-jira-board.png'
 
+// Projet 4 Images (Zando Prix)
+import zandoAccueil from '../assets/case-study/projet4/zando-accueil.jpeg'
+import zandoCarte from '../assets/case-study/projet4/zando-carte.jpeg'
+import marcheTerrainEtals from '../assets/case-study/projet4/marche-terrain-etals.jpeg'
+import marcheTerrainPrix from '../assets/case-study/projet4/marche-terrain-prix.jpeg'
+
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
   show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.2, 0.8, 0.2, 1] } },
@@ -126,6 +132,14 @@ export default function Realisations() {
       badge: 'Stratégie & OKRs',
       role: 'Product Manager',
     },
+    {
+      id: 'zando',
+      num: '04',
+      title: 'Zando Prix',
+      subtitle: 'Comparateur des prix réels des marchés · Brazzaville',
+      badge: 'Sprint & Recette',
+      role: 'Product Owner',
+    },
   ]
 
   const galleryDiscovery = [
@@ -153,6 +167,15 @@ export default function Realisations() {
   const galleryYangoDriver = [
     { src: yangoDriverDashboard, alt: 'Driver Dashboard Yango avec transparence des revenus en FCFA', caption: 'Driver Dashboard — Transparence des gains journaliers en FCFA, courses et notation' },
   ]
+  const galleryZandoTerrain = [
+    { src: marcheTerrainPrix, alt: "Étal de légumes sous parasols avec des prix affichés à 100, 250 et 500 francs sur des pancartes", caption: "Le terrain — prix calés sur 100, 250 et 500 F : la monnaie manque, d'où l'affichage sans décimale (règle R2)" },
+    { src: marcheTerrainEtals, alt: "Allée de marché couvert à Brazzaville, étals de tomates, légumes verts et poisson", caption: "Relever ici sans passer pour un contrôleur : on demande en client, on note après avoir quitté l'allée" },
+  ]
+  const galleryZandoProduit = [
+    { src: zandoAccueil, alt: "Écran d'accueil Zando Prix : tableau des 12 produits sur 4 marchés avec prix, unité de référence et fraîcheur en jours", caption: "Accueil — tableau 12 × 4, unité de référence sous chaque produit, fraîcheur en jours écoulés et couverture 46/48" },
+    { src: zandoCarte, alt: "Carte des marchés de Brazzaville avec le prix du riz importé par marché et le coût de l'aller-retour depuis le marché de départ choisi", caption: "Carte des 4 marchés — prix, distance et coût A/R côte à côte : le calcul de la règle R4 rendu visible, depuis le marché de départ choisi par l'utilisateur" },
+  ]
+
   const galleryYangoAtlassian = [
     { src: yangoConfluence, alt: 'Espace Confluence Vision & Roadmap Yango avec les documents de recherche', caption: 'Confluence — Market research, Benchmark concurrentiel, One-page vision & OKRs' },
     { src: yangoJira, alt: 'Tableau Jira de suivi de projet et priorisation RICE pour Yango', caption: 'Jira Software — Suivi des phases de recherche, interviews, vision et scoring RICE' },
@@ -176,7 +199,7 @@ export default function Realisations() {
         </motion.div>
 
         {/* Project Selector Tabs */}
-        <div className="grid sm:grid-cols-3 gap-4 mb-16">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-16">
           {projectsList.map((p) => {
             const isSelected = activeProject === p.id
             return (
@@ -714,6 +737,230 @@ export default function Realisations() {
                     ["Vision stratégique bilatérale", "Capacité à diagnostiquer les faiblesses d'une marketplace à deux faces et à structurer un modèle économique viable."],
                     ["Maîtrise d'Atlassian (Jira & Confluence)", "Organisation rigoureuse de la documentation produit et priorisation objective par le framework RICE."],
                     ["Culture du résultat & OKRs", "Fixation d'objectifs mesurables et réalistes pour guider l'exécution et la rentabilité."],
+                  ].map(([title, desc]) => (
+                    <div key={title} className="border border-line rounded-xl p-5 bg-raised">
+                      <h5 className="font-semibold mb-1.5">{title}</h5>
+                      <p className="text-sm text-ink-soft">{desc}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </motion.div>
+          )}
+
+          {/* ===================== PROJET 04 : ZANDO PRIX (COMPARATEUR DE MARCHÉS) ===================== */}
+          {activeProject === 'zando' && (
+            <motion.div
+              key="zando"
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -16 }}
+              transition={{ duration: 0.35 }}
+            >
+              <div className="mb-16">
+                <span className="font-mono text-xs font-medium tracking-widest uppercase text-ink-faint">Projet 04</span>
+                <h3 className="text-[2rem] sm:text-5xl font-semibold mt-2.5 mb-4">Zando Prix — Comparateur des marchés</h3>
+                <p className="text-lg text-ink-soft max-w-[58ch] mb-6">
+                  À Brazzaville, le prix d'un même produit change d'un marché à l'autre, d'un étal à l'autre dans la même allée, et d'une semaine à l'autre. L'information existe — elle est criée toute la journée sur les étals — mais personne ne la structure. En tant que <b className="text-ink font-semibold">Product Owner</b> du squad Fullstack B, j'ai cadré et livré en <b className="text-ink font-semibold">un sprint unique de 9 jours</b> un comparateur des prix relevés sur 4 marchés : Total, Poto-Poto, Moungali et Ouenzé. Le produit répond à une seule question, celle du matin : <b className="text-ink font-semibold">est-ce que l'écart couvre le prix du transport, oui ou non</b>.
+                </p>
+                <div className="flex flex-wrap gap-2.5">
+                  <span className="font-mono text-xs border border-line-strong rounded-full px-3.5 py-1.5 text-ink-soft">
+                    RÔLE — <b className="text-ink font-semibold">Product Owner</b>
+                  </span>
+                  <span className="font-mono text-xs border border-line-strong rounded-full px-3.5 py-1.5 text-ink-soft">
+                    DURÉE — <b className="text-ink font-semibold">Sprint unique de 9 jours, week-end travaillé</b>
+                  </span>
+                  <span className="font-mono text-xs border border-line-strong rounded-full px-3.5 py-1.5 text-ink-soft">
+                    TERRAIN — <b className="text-ink font-semibold">4 marchés · 12 produits · 48 relevés</b>
+                  </span>
+                  <span className="font-mono text-xs border border-line-strong rounded-full px-3.5 py-1.5 text-ink-soft">
+                    OUTILS — <b className="text-ink font-semibold">Trello, Jira, Google Workspace</b>
+                  </span>
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-16">
+                <Step num="01" title="Le problème">
+                  <p className="text-ink-soft max-w-[66ch]">
+                    Trois choses rendent la comparaison impossible. Les quantités n'ont pas de nom stable : la « mesure » est une boîte de tomate chez l'une et un gobelet chez l'autre. Le prix annoncé n'est pas le prix payé : on marchande, et la cliente connue ne paie pas comme le passant. Enfin, se déplacer coûte : un aller-retour vers un autre marché mange l'économie réalisée si l'écart est de cent francs.
+                  </p>
+                  <p className="font-display font-medium text-xl sm:text-2xl border-l-[3px] border-amber pl-5 mt-5 max-w-[52ch]">
+                    « Je dois décider ce matin où acheter, et je n'ai aucun moyen de savoir si le prix qu'on va m'annoncer est celui du marché — ni si aller ailleurs vaut le déplacement. »
+                  </p>
+                </Step>
+
+                <Step num="02" title="La cible et ses contraintes réelles">
+                  <p className="text-ink-soft max-w-[66ch] mb-5">
+                    Cible primaire : la personne qui fait les achats du foyer, 25 à 45 ans. Elle achète presque tous les jours, pour le repas du soir — peu de foyers ont un congélateur et les coupures rendent le stockage risqué. Chaque contrainte de terrain a été traduite en contrainte produit.
+                  </p>
+                  <div className="grid sm:grid-cols-3 gap-4">
+                    {[
+                      ['Décision du matin même', "On achète au jour le jour. Donc ni historique, ni courbes, ni planification hebdomadaire : le produit sert une seule décision, celle de ce matin."],
+                      ['Téléphone d\'entrée de gamme', "Forfait data acheté à la journée, 3G irrégulière, consultation debout dans l'allée : un plafond de 300 Ko au premier chargement, des vignettes chargées seulement après le texte, et la consultation des derniers prix connus sans réseau."],
+                      ['Relevé discret ou pas de relevé', "Sortir un carnet devant un étal fait passer pour un agent des impôts. Protocole imposé : on demande en client, on note hors de l'allée, on achète un petit article."],
+                    ].map(([title, desc]) => (
+                      <div key={title} className="border border-line rounded-xl p-5 bg-raised">
+                        <h5 className="font-semibold mb-1.5">{title}</h5>
+                        <p className="text-sm text-ink-soft">{desc}</p>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="grid sm:grid-cols-2 gap-4 mt-6">
+                    {galleryZandoTerrain.map((img) => (
+                      <GalleryFrame key={img.caption} image={img} onOpen={setLightboxImage} />
+                    ))}
+                  </div>
+                </Step>
+
+                <Step num="03" title="Le protocole de relevé, livrable à part entière">
+                  <p className="text-ink-soft max-w-[66ch] mb-5">
+                    Sans protocole écrit, deux relevés du même produit ne sont pas comparables. Je l'ai traité comme une story : c'est lui qui garantit la qualité de la donnée affichée.
+                  </p>
+                  <div className="grid sm:grid-cols-2 gap-4">
+                    <div className="p-5 rounded-xl bg-raised border border-line">
+                      <h5 className="font-semibold mb-2">Règles de collecte</h5>
+                      <ul className="text-sm text-ink-soft space-y-2 list-disc list-inside">
+                        <li>Jeudi et vendredi, <b className="text-ink font-medium">7h30–10h30</b> : les prix bradés de fin de journée ne sont pas le prix du marché.</li>
+                        <li>Trois étals par produit, non contigus, pris au milieu de l'allée — les étals d'entrée sont plus chers.</li>
+                        <li>Prix retenu = <b className="text-ink font-medium">médiane des trois étals</b>, notée telle qu'annoncée.</li>
+                        <li>Écart de plus de 40 % entre deux étals → deux étals de plus, sinon « prix instable ».</li>
+                      </ul>
+                    </div>
+                    <div className="p-5 rounded-xl bg-raised border border-line">
+                      <h5 className="font-semibold mb-2">Ce qu'on refuse de relever</h5>
+                      <ul className="text-sm text-ink-soft space-y-2 list-disc list-inside">
+                        <li>Un prix qui ne porte pas sur l'unité de référence : on passe à l'étal suivant, sans correction ni estimation.</li>
+                        <li>Un produit non vu devient « <b className="text-ink font-medium">pas vu ce jour</b> » — jamais un prix repris d'un autre marché.</li>
+                        <li>Aucun prix négocié : le produit publie des prix annoncés, avant marchandage.</li>
+                        <li>Coût de la rigueur : <b className="text-ink font-medium">1 h à 1 h 30 par marché</b>, assumé au planning.</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div className="mt-6 p-4 rounded-xl bg-amber/10 text-sm">
+                    <b className="text-amber font-semibold">Biais consigné, pas masqué :</b> le sprint tombe en début de mois, juste après les salaires — période où les prix se tiennent. Les écarts mesurés sont donc probablement plus faibles qu'en fin de mois. Le biais est écrit dans le fichier de données et rappelé à la démo.
+                  </div>
+                </Step>
+
+                <Step num="04" title="Les règles métier : ce que le PM doit trancher pour que le code existe">
+                  <p className="text-ink-soft max-w-[66ch] mb-5">
+                    Neuf règles numérotées R1 à R9, rattachées aux user stories et aux cas de test. Sans elles, les développeurs ne peuvent pas coder — et chaque règle ferme une porte à une information trompeuse.
+                  </p>
+                  <div className="grid sm:grid-cols-2 gap-4">
+                    {[
+                      ['R1 — Trois mentions obligatoires', "Tout prix affiché porte l'unité de référence, le marché et la date. S'il en manque une, il n'est pas publié."],
+                      ['R4 — Écart utile', "Un meilleur marché n'est signalé que si l'écart dépasse le coût d'un aller-retour, et si 3 marchés sur 4 ont un relevé récent."],
+                      ['R5 — Badge unique', "« le moins cher relevé », jamais « meilleur prix » ni « à acheter ici ». Jamais affiché seul : le verdict de déplacement l'accompagne."],
+                      ['R6 — Péremption courte', "Vert sous 7 jours, orange « à vérifier » jusqu'à 14, puis « périmé », grisé et exclu de toute comparaison."],
+                      ['R7 — Contributions', "Une contribution n'est jamais un relevé : rangée dans « Mes prix », exclue du tri, du badge et de l'écart utile. Conservée sur le téléphone de son auteur, jamais transmise. Refus silencieux interdit."],
+                      ['R9 — Dates en jours écoulés', "« aujourd'hui », « hier », « il y a 3 jours ». Jamais de date. Horloge fausse → « date incertaine, à vérifier »."],
+                    ].map(([title, desc]) => (
+                      <div key={title} className="border border-line rounded-xl p-5 bg-raised">
+                        <h5 className="font-semibold mb-1.5 font-mono text-[0.95rem]">{title}</h5>
+                        <p className="text-sm text-ink-soft">{desc}</p>
+                      </div>
+                    ))}
+                  </div>
+                </Step>
+
+                <Step num="05" title="MVP livré & arbitrages assumés">
+                  <p className="text-ink-soft max-w-[66ch] mb-4">
+                    10 user stories, priorisées MoSCoW : 7 Must attendus pour J6 au soir, 3 Should qui font partie intégrante du MVP. Retenu — puis écarté, avec la raison écrite.
+                  </p>
+                  <div className="grid sm:grid-cols-2 gap-4 mb-8">
+                    {galleryZandoProduit.map((img) => (
+                      <GalleryFrame key={img.caption} image={img} onOpen={setLightboxImage} />
+                    ))}
+                  </div>
+                  <div className="flex flex-wrap gap-2.5 mb-6">
+                    {[
+                      'Tableau 12 produits × 4 marchés',
+                      'Fiche produit comparative',
+                      'Unité de référence et format décrits',
+                      'Fraîcheur et péremption automatiques',
+                      'Verdict « ça vaut le déplacement »',
+                      'Recherche par autres noms (makala, madesu…)',
+                      'Proposer un prix',
+                      'Consultation hors réseau',
+                      'Panier multi-produits',
+                    ].map((f) => (
+                      <span key={f} className="text-sm px-3.5 py-2 rounded-full bg-forest/10 text-forest-strong dark:text-forest">
+                        {f}
+                      </span>
+                    ))}
+                    {[
+                      'Prix au kilo / conversion des unités',
+                      'Prix moyen de Brazzaville',
+                      'Prix négociés et « client fidèle »',
+                      'Historique et courbes',
+                      'Comptes utilisateurs',
+                      'Photos de produits',
+                    ].map((f) => (
+                      <span key={f} className="text-sm px-3.5 py-2 rounded-full border border-line-strong text-ink-faint line-through">
+                        {f}
+                      </span>
+                    ))}
+                  </div>
+                  <div className="p-4 rounded-xl bg-raised border border-line text-sm">
+                    <b className="text-forest font-semibold">Arbitrage clé PO :</b> le prix au kilo a été classé Won't et annoncé au lancement, le premier matin — il a bien été redemandé en cours de sprint, et n'a pas été rouvert. Un tas de tomates n'a pas de poids stable ; diviser un prix par un poids supposé produirait un chiffre faux, présenté par l'interface avec l'autorité d'un calcul. La comparabilité est obtenue autrement : en fixant une unité de référence <i>au relevé</i>, pas en convertissant après coup.
+                  </div>
+                  <div className="mt-4 p-4 rounded-xl bg-raised border border-line text-sm">
+                    <b className="text-forest font-semibold">Une carte, mais pas de géolocalisation :</b> l'itinéraire et le repérage GPS sont restés en Won't — l'utilisateur sait où sont ses marchés. Ce que la carte apporte est autre chose : l'utilisateur déclare son marché de départ, et chaque marché affiche alors son prix <i>à côté</i> du coût de l'aller-retour depuis ce point. Elle ne dit pas où aller, elle montre le calcul que la règle R4 tranche.
+                  </div>
+                </Step>
+
+                <Step num="06" title="Recette : 63 cas de test sur téléphone réel">
+                  <p className="text-ink-soft max-w-[66ch] mb-6">
+                    Un cas de test par critère d'acceptation, plus les bornes et les cas d'erreur que les critères supposent sans les nommer. Passés sur un Android d'entrée de gamme, en 3G réelle, avec un jeu de données de recette contenant ce que le terrain ne fournit pas : un relevé de 9 jours, un de 15, une case « pas vu ce jour », une case « prix instable », deux marchés au même prix.
+                  </p>
+                  <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <StatCard target={63} max={63} note="cas de test issus des stories, tous conformes" delay={0} />
+                    <StatCard target={10} max={10} note="user stories livrées, Must et Should" delay={80} />
+                    <StatCard target={46} max={48} note="cases produit × marché renseignées — 2 « pas vu ce jour »" delay={160} />
+                    <StatCard target={9} max={9} note="jours de sprint, du cadrage à la démo" delay={240} />
+                  </div>
+                  <div className="mt-6 p-4 rounded-xl bg-amber/10 text-sm">
+                    Cas de borne explicitement tranchés en amont : écart <b className="text-amber font-semibold">exactement égal</b> au coût du trajet → « ça ne vaut pas le déplacement » (R4 dit « dépasse ») ; horloge du téléphone reculée → aucun nombre de jours, mention « date incertaine ».
+                  </div>
+                  <div className="mt-4 p-4 rounded-xl bg-raised border border-line text-sm">
+                    <b className="text-forest font-semibold">Verdict affiché en une phrase :</b> « 2 produits sur 12 valent le déplacement ». Sur 12 produits relevés, l'écart ne couvre le transport que deux fois — le riz importé en sac (−3 000 F à Moungali) et le carton de mpiodi (−3 500 F à Ouenzé). C'est la démonstration de la règle R4 : sans elle, le produit aurait mis en avant dix meilleurs prix qui coûtent plus cher à aller chercher qu'ils ne rapportent.
+                  </div>
+                </Step>
+
+                <Step num="07" title="Roadmap Now / Next / Later">
+                  <p className="text-ink-soft max-w-[66ch] mb-5">
+                    Organisée par horizons et non par dates : chaque élément porte le résultat attendu et le <b className="text-ink font-medium">déclencheur</b> qui le fait monter d'un cran. Au-delà du sprint, rien n'est promis à une semaine précise.
+                  </p>
+                  <div className="flex flex-wrap gap-2.5 mb-6">
+                    {[
+                      'Partage WhatsApp de la fiche',
+                      'Seuil R4 sur tarifs constatés',
+                      'Relevé de milieu de mois',
+                      'Écart du week-end',
+                      'Filtre par marché',
+                      'Extension à 3 marchés',
+                      'Collecte des contributions',
+                      'Panier : où le total revient le moins cher',
+                    ].map((f) => (
+                      <span key={f} className="text-sm px-3.5 py-2 rounded-full bg-amber/10 text-amber">
+                        {f}
+                      </span>
+                    ))}
+                  </div>
+                  <div className="p-4 rounded-xl bg-raised border border-line text-sm">
+                    <b className="text-forest font-semibold">La décision ouverte à la démo n'est pas technique :</b> qui tient le relevé hebdomadaire du lundi matin. Sans réponse, le produit est périmé en trois semaines — et c'est un problème de PM, pas de développeur.
+                  </div>
+                </Step>
+              </div>
+
+              <div className="mt-20 pt-14 border-t border-line">
+                <h4 className="text-xl sm:text-2xl font-semibold mb-8 max-w-[30ch]">
+                  Ce que ce projet montre de ma pratique PO
+                </h4>
+                <div className="grid sm:grid-cols-3 gap-4">
+                  {[
+                    ['Écrire les règles avant le code', "Neuf règles métier numérotées, rattachées aux stories et aux cas de test : les développeurs n'ont eu ni à deviner, ni à inventer un arbitrage produit."],
+                    ['Refuser le chiffre faux', "Dire non au prix au kilo malgré la demande répétée : une information inventée présentée par une interface a l'autorité d'un fait."],
+                    ['Traiter la donnée comme un livrable', "Un protocole de relevé écrit, un biais consigné, et la question « qui tient le relevé » posée à la démo — sinon le produit meurt en trois semaines."],
                   ].map(([title, desc]) => (
                     <div key={title} className="border border-line rounded-xl p-5 bg-raised">
                       <h5 className="font-semibold mb-1.5">{title}</h5>

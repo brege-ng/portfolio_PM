@@ -44,7 +44,7 @@ export default function About() {
             <p>
               Formé aux fondamentaux du Product Management (Akieni Academy), j'applique aujourd'hui
               cette double casquette — technique et produit — sur des projets ancrés dans des besoins
-              concrets : SportConnect Congo (centralisation sportive), Tokende (covoiturage urbain en squad agile) ou encore le repositionnement stratégique de Yango à Brazzaville.
+              concrets : SportConnect Congo (centralisation sportive), Tokende (covoiturage urbain en squad agile), le repositionnement stratégique de Yango à Brazzaville ou encore Zando Prix (comparateur des prix des marchés).
             </p>
           </motion.div>
 
